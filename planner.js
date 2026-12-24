@@ -117,7 +117,7 @@
       s.off=s.days.every((v,i)=>!sunday(i+1)||v==='WO');
       anchor=null;focusDay=day;
       render(skipped && start===end?'Weekly Off kept. Select Present for a working day first.':
-        labels[mode]+' · '+(start===end?'Day '+start:'Days '+start+'–'+end)+(skipped?' · '+skipped+' weekly off dates kept.':'.'));
+        labels[mode]+' · '+(start===end?'Day '+start:'Days '+start+'–'+end)+(skipped?' · Kept '+skipped+(skipped===1?' weekly off.':' weekly offs.'):'.'));
     }
     get('full').querySelector('[data-day="'+day+'"]').focus({preventScroll:true});
   }

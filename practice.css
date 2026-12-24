@@ -291,3 +291,20 @@ html{scroll-padding-top:110px}
 .pay-spinner{animation:none}
 }
 
+/* The allowance breakdown takes a full line above the monetary comparison. */
+.payroll-real .pay-hma-row small,.payroll-real .pay-review-stats small{font-size:.73rem}
+.payroll-real .pay-hma-row strong{font-size:.82rem}
+.payroll-real .popup-panel #pay-review-count{color:#00665e;font-weight:700;font-size:.82rem}
+.allowance-review thead{position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px}
+.allowance-review table,.allowance-review tbody{display:block}
+.allowance-review tr{display:grid;grid-template-columns:1fr 1fr .92fr;align-items:center;border-bottom:1px solid #dce7e7;gap:8px 6px;padding:12px}
+.payroll-real .allowance-review td{display:block;font-size:.76rem;padding:0;border:0}
+.allowance-review td:first-child{grid-column:1/-1;font-weight:700}
+.allowance-review td:first-child small{font-size:.74rem;line-height:1.5;margin-top:3px;color:#435d6c}
+.allowance-review td[data-caption]:before{content:attr(data-caption);display:block;color:#4e6874;font-size:.67rem;font-weight:400}
+.allowance-review td:last-child{justify-self:end;color:#506775}
+.allowance-review td.pay-ok{color:#00665e;font-weight:700}
+.allowance-review td.pay-ok:last-child{padding:3px 6px;border-radius:5px;background:#dcf5ec}
+#pay-review-scroll.allowance-review:not(.pay-expanded){max-height:278px}
+#pay-popup{scroll-padding-top:8px}
+#pay-popup .popup-panel label#zero-confirm{color:#87501b}
